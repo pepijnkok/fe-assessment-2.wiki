@@ -6,17 +6,17 @@ Elke variabele die buiten een functie wordt gedeclareerd, behoort tot de global 
 Elke functie heeft zijn eigen scope en elke variabele die binnen deze functie wordt gedeclareerd is dus ook alleen toegankelijk vanuit deze functie en alle geneste functies. Omdat de local scope in JavaScript gemaakt wordt door functies, wordt het ook de function scope genoemd. Als  een functie in een andere functie wordt geplaatst, dan wordt het ook wel een nested scope genoemd.
 
 ```javascript
-var test = "I'm global";
+var test = "I'm global scope";
 
 function testScope() {
-  var test = "I'm local";
+  var test = "I'm local scope";
 
   console.log (test);     
 }
 
-testScope();           // output: I'm local
+testScope();           // output: I'm local scope
 
-console.log(test);     // output: I'm global
+console.log(test);     // output: I'm global scope
 ```
 
 Bij dit voorbeeld kan je duidelijk zien wanneer een functie global scope is of wanneer deze local scope is.
