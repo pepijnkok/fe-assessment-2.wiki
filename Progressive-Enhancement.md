@@ -44,7 +44,7 @@ Naast een afbeelding van de stad staat er ook een stukje informatie over deze st
 ![Screenshot 2020-06-27 at 23 14 58](https://user-images.githubusercontent.com/59015908/85932384-07af7580-b8cc-11ea-8d77-6638da4878b5.png)
 
 CSS
-Als er CSS wordt toegevoegd ziet het geheel er mooier uit en wordt er gebruik gemaakt van knoppen.
+Als er CSS wordt toegevoegd ziet het geheel er mooier uit en wordt er gebruik gemaakt van knoppen en de opties die alleen beschikbaar zijn met javascript niet meer te zien op de pagina.
 ![Screenshot 2020-06-27 at 23 15 21](https://user-images.githubusercontent.com/59015908/85932392-1433ce00-b8cc-11ea-93c5-4df99772a0bb.png)
 
 JavaScript
