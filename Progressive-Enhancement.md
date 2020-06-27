@@ -27,9 +27,11 @@ Hierna heb ik zelf ook gekeken wat voor opties er mogelijk zijn om allemaal voor
 Ik kwam dit voorbeeld tegen en ik vond het gelijk heel duidelijk.
 
 ![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
+
 Bij deze eerste afbeelding ontbreekt er javascript en kan je met een input veld de volgorde aangeven.
 
 ![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
+
 Bij de tweede afbeelding is er javascript toegevoegd en kan er gebruik worden gemaakt van een mooie drag-and-drop om de volgorde te bepalen.
 
 
