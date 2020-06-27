@@ -1,1 +1,1 @@
-d
+een Closure geeft je toegang tot de outer function’s scope van een inner function. In JavaScript worden closures telkens gemaakt op het moment dat er een nieuwe functie wordt aangemaakt.
