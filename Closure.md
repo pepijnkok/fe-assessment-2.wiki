@@ -12,11 +12,13 @@ function outer() {
 }
 ```
 
-Here we have two functions:
-an outer function outer which has a variable b, and returns the inner function
-an inner function inner which has its variable called a, and accesses an outer variable b, within its function body
-The scope of variable b is limited to the outer function, and the scope of variable a is limited to the inner function.
-Let us now invoke the outer() function, and store the result of the outer() function in a variable X. Let us then invoke the outer() function a second time and store it in variable Y.
+In dit voorbeeld staan 2 functies:
+Een outer function genaamd 'outer' die de variabele 'b' heeft, en de inner function teruggeeft.
+Een inner function genaamd 'inner' die de variabele 'a' heeft en toegang heeft tot de outer variabele b binnen in de body van de function.
+
+De scope van de variabele b is gelimiteerd tot de outer function en de scope van de variabele a is gelimiteerd tot de inner function.
+Dit is een kort en simpel voorbeeld van hoe een Closure binnen in JavaScript werkt.
+
 
 ## Bronnen
 
