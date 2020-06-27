@@ -34,6 +34,21 @@ Bij deze eerste afbeelding ontbreekt er javascript en kan je met een input veld 
 
 Bij de tweede afbeelding is er javascript toegevoegd en kan er gebruik worden gemaakt van een mooie drag-and-drop om de volgorde te bepalen.
 
+## Eigen idee
+
+Ik heb hierdoor zelf veel inspiratie gekregen en dit tot mijn eigen idee uitgewerkt.
+
+HTML
+
+![Screenshot 2020-06-27 at 23 14 58](https://user-images.githubusercontent.com/59015908/85932384-07af7580-b8cc-11ea-8d77-6638da4878b5.png)
+
+CSS
+
+![Screenshot 2020-06-27 at 23 15 21](https://user-images.githubusercontent.com/59015908/85932392-1433ce00-b8cc-11ea-93c5-4df99772a0bb.png)
+
+JavaScript
+
+![Screenshot 2020-06-27 at 23 15 48](https://user-images.githubusercontent.com/59015908/85932400-24e44400-b8cc-11ea-8cf4-078a7ccc8963.png)
 
 ## Bronnen: 
 - Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
