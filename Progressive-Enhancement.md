@@ -40,15 +40,15 @@ Ik heb hierdoor zelf veel inspiratie gekregen en dit tot mijn eigen idee uitgewe
 
 HTML
 Dit is de solide basis die altijd beschikbaar zou zijn. Het zijn steden in de wereld die je een eigen rating kan geven van 0-10.
-Naast een afbeelding van de stad staat er een dropdown 
+Naast een afbeelding van de stad staat er een dropdown zodat je een cijfer kan bepalen.
 ![Screenshot 2020-06-27 at 23 14 58](https://user-images.githubusercontent.com/59015908/85932384-07af7580-b8cc-11ea-8d77-6638da4878b5.png)
 
 CSS
-
+Als er CSS wordt toegevoegd ziet het geheel er mooier uit en wordt er gebruik gemaakt van knoppen.
 ![Screenshot 2020-06-27 at 23 15 21](https://user-images.githubusercontent.com/59015908/85932392-1433ce00-b8cc-11ea-93c5-4df99772a0bb.png)
 
 JavaScript
-
+Als er tenslotte ook nog javascript beschikbaar is dan kan er gebruik worden gemaakt van de '+' en '-' knop waarmee je de rating kan aanpassen. Ook zal de informatie over de stad in een dropdown staan en kan je er zelf voor kiezen als je dit wilt lezen.
 ![Screenshot 2020-06-27 at 23 15 48](https://user-images.githubusercontent.com/59015908/85932400-24e44400-b8cc-11ea-8cf4-078a7ccc8963.png)
 
 ## Bronnen: 
