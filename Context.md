@@ -1,6 +1,10 @@
 ## Context
 
-Context is altijd de waarde van het keyword 'this'. Dit is een verwijzing naar het object dat 'eigenaar' is van de momenteel uitgevoerde code of de functie waarnaar op dat moment wordt gekeken.
+Context is altijd de waarde van het keyword 'this'. Dit is een verwijzing naar het object dat 'eigenaar' is van de momenteel uitgevoerde code of de functie waarnaar op dat moment wordt gekeken. De waarde van 'this' hangt dus ook af vanaf waar je het gebruikt in de code. Als je globaal 'this' gebruikt komt de waarde 'window' terug omdat dit het globale object is.
+
+console.log(this)
+
+![Screenshot 2020-06-28 at 01 54 52](https://user-images.githubusercontent.com/59015908/85934433-6e3f8e00-b8e2-11ea-8cc9-2dad9d418bd6.png)
 
 ## Bronnen
 Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
