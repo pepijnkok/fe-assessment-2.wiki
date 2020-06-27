@@ -3,7 +3,7 @@ Het concept van een variabele scope wordt bepaald door de locatie van de variabe
 Javascript heeft 2 scopes, de global en de local scope.
 
 Elke variabele die buiten een functie wordt gedeclareerd, behoort tot de global scope en is daarom ook overal in de code toegankelijk.
-Dus als een variabele buiten de {} en de functie wordt gedeclareerd behoort het tot de global scope. Twee variabele kunnen ook niet dezelfde naam hebben in de global scope, dit zal dan voor een botsing komen met de namen.
+Dus als een variabele buiten de curly brackets en de functie wordt gedeclareerd behoort het tot de global scope. Twee variabele kunnen ook niet dezelfde naam hebben in de global scope, dit zal dan voor een botsing komen met de namen.
 Elke functie heeft zijn eigen scope en elke variabele die binnen deze functie wordt gedeclareerd is dus ook alleen toegankelijk vanuit deze functie en alle geneste functies. Omdat de local scope in JavaScript gemaakt wordt door functies, wordt het ook de function scope genoemd. Als  een functie in een andere functie wordt geplaatst, dan wordt het ook wel een nested scope genoemd.
 
 ```javascript
