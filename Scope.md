@@ -22,4 +22,4 @@ console.log(test);     // output: I'm global
 Bij dit voorbeeld kan je duidelijk zien wanneer een functie global scope is of wanneer deze local scope is.
 
 ## Bronnen: 
-Gerchev, I.(2014, 2 december). Demystifying JavaScript Variable Scope and Hoisting. Geraadpleegd op 27 juni, van https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.
+Gerchev, I. (2014, 2 december). Demystifying JavaScript Variable Scope and Hoisting. Geraadpleegd op 27 juni, van https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.
