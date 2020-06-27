@@ -39,7 +39,8 @@ Bij de tweede afbeelding is er javascript toegevoegd en kan er gebruik worden ge
 Ik heb hierdoor zelf veel inspiratie gekregen en dit tot mijn eigen idee uitgewerkt.
 
 HTML
-
+Dit is de solide basis die altijd beschikbaar zou zijn. Het zijn steden in de wereld die je een eigen rating kan geven van 0-10.
+Naast een afbeelding van de stad staat er een dropdown 
 ![Screenshot 2020-06-27 at 23 14 58](https://user-images.githubusercontent.com/59015908/85932384-07af7580-b8cc-11ea-8d77-6638da4878b5.png)
 
 CSS
