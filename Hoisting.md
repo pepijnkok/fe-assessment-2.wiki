@@ -30,4 +30,4 @@ De variabele state wordt als eerst gelezen door de hoisting van JavaScript.
 
 
 ## Bronnen: 
-Gerchev, I. (2014, 2 december). Demystifying JavaScript Variable Scope and Hoisting. Geraadpleegd op 27 juni, van https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.
+Gerchev, I. (2014, 2 december). Demystifying JavaScript Variable Scope and Hoisting. Geraadpleegd van https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.
