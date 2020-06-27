@@ -1,3 +1,5 @@
+## Context
+
 Context is altijd de waarde van het keyword 'this'. Dit is een verwijzing naar het object dat 'eigenaar' is van de momenteel uitgevoerde code of de functie waarnaar op dat moment wordt gekeken.
 
 ## Bronnen
