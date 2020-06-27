@@ -22,4 +22,4 @@ Dit is een kort en simpel voorbeeld van hoe een Closure binnen in JavaScript wer
 
 ## Bronnen
 
-Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd op 27 juni 2020, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
