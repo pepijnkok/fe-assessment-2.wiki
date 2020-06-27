@@ -2,5 +2,4 @@ een Closure in JavaScript geeft je toegang tot de outer function’s scope van e
 
 ## Bronnen
 
-Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Medium. Geraadpleegd 
- op 27 juni 2020, vanhttps://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd op 27 juni 2020, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
