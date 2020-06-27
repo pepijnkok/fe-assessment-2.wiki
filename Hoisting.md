@@ -1,3 +1,5 @@
+## Hoisting
+
 JavaScript voert veel dingen achter de schermen uit, en een daarvan wordt hoisting genoemd. Hoisting is een 'verborgen' gedrag en dus niet zichtbaar voor de meeste mensen, dit kan voor veel verwarring zorgen als je dit niet weet. De beste manier om na te denken over het gedrag van JavaScript-variabelen is om ze altijd te visualiseren als bestaande uit twee delen: een verklaring en een opdracht:
 
 
