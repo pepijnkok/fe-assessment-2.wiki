@@ -6,14 +6,15 @@ Progressive Enhancement (PE) is het principe om te beginnen met een solide basis
 
 PE verschilt heel erg van Graceful Degradation (GD) doordat GD de weg van complexiteit naar eenvoudigheid is. PE is de weg van eenvoudigheid naar complexiteit. PE wordt als een betere methode beschouwd dan GD omdat het in de solide basis al een groter aantal potentiële problemen te behandelen heeft en gelijk kan oplossen.
 
-
+![image](https://user-images.githubusercontent.com/59015908/85931127-53f5b800-b8c2-11ea-9f09-3eff4bcc44f9.png)
+In deze afbeelding is het principe mooi uitgebeeld. De HTMl is de solide basis, hierna komt de css als een mooi laagje over de website heen. Een tenslotte komt de javascript als de finishing touch.
 
 ![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
 
 ![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
 
 
-![image](https://user-images.githubusercontent.com/59015908/85931127-53f5b800-b8c2-11ea-9f09-3eff4bcc44f9.png)
+
 
 
 
