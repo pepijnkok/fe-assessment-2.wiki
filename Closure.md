@@ -1,3 +1,5 @@
+## Closure
+
 een Closure in JavaScript geeft je toegang tot de outer function’s scope van een inner function. De functie heeft dan toegang tot drie scopes, dit zijn de global scope, de scope van de omsluitende functie en zijn eigen functie scope die variabele definieert tussen de curly brackets. In JavaScript worden closures telkens gemaakt op het moment dat er een nieuwe functie wordt aangemaakt.
 
 ```javascript
