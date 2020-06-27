@@ -11,23 +11,22 @@ var state = "ready";   // declaration plus definition
 In de bovenstaande code wordt eerst de variabel gedeclareerd en hierna wordt de waarde "ready" eraan toegevoegd. In de laatste coderegel zie je dat deze twee stappen gecombineerd kunnen worden tot 1 regel. Javascript behandelt dit alsnog als twee afzonderlijke instructies, net zoals als in de eerste twee regels van het voorbeeld.
 
 
-We weten al dat elke variabele die binnen een bereik wordt gedeclareerd, tot dat bereik behoort. Maar wat we nog niet weten, is dat ongeacht waar variabelen binnen een bepaald bereik worden gedeclareerd, alle declaraties van variabelen naar de top van hun bereik worden verplaatst (globaal of lokaal). Dit wordt hijsen genoemd, omdat de declaraties van variabelen naar de bovenkant van de scope worden gehesen. Merk op dat hijsen alleen de aangifte verplaatst. Alle opdrachten blijven staan. Laten we een voorbeeld bekijken:
+Elke variabele die binnen een bereik wordt gedeclareerd, die behoort tot dat bereik. Maar ongeacht waar variabelen binnen een bepaald bereik worden gedeclareerd, alle declaraties van variabelen naar de top van hun bereik worden verplaatst (globaal of lokaal). Dit wordt hoisting (hijsen) genoemd, omdat de declaraties van variabelen naar de bovenkant van de scope worden gehesen. 
+
 
 ```javascript
 console.log(state);   // output: undefined
 var state = "ready";
 ```
+Uit dit voorbeeld stukje code komt nu undefined omdat alleen de variabele gedeclareerd wordt achter de schermen door javascript maar dit zie je zelf niet.
 
 ```javascript
 var state;           // moved to the top
 console.log(state);   
 state = "ready";     // left in place
 ```
-
-
-
-
-
+Dit is dus hoe de code door javascript wordt gelezen.
+De variabele state wordt als eerst gelezen door de hoisting.
 
 
 ## Bronnen: 
