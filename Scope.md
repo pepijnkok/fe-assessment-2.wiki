@@ -1,3 +1,5 @@
+## Scope
+
 Het concept van een variabele scope wordt bepaald door de locatie van de variabelen en definieert het deel van het programma waar een bepaalde variabele toegankelijk is.
 
 Javascript heeft 2 scopes, de global en de local scope.
