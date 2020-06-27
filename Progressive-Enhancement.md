@@ -9,16 +9,6 @@ PE verschilt heel erg van Graceful Degradation (GD) doordat GD de weg van comple
 ![image](https://user-images.githubusercontent.com/59015908/85931127-53f5b800-b8c2-11ea-9f09-3eff4bcc44f9.png)
 In deze afbeelding is het principe mooi uitgebeeld. De HTMl is de solide basis, hierna komt de css als een mooi laagje over de website heen. En tenslotte komt de javascript als de finishing touch.
 
-![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
-
-![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
-
-
-
-
-
-
-
 
 Ik heb hier onderzoek naar gedaan en ik kwam er al snel achter dat veel website niet werken zonder javascript, hier zijn enkele voorbeelden:
 
@@ -33,9 +23,23 @@ En bij Twitch blijft de pagina oneindig laden en kom je er dus zonder javascript
 Ik heb ook een goed voorbeeld gevonden waar de website nog prima werkte zonder javascript.
 Bij deze website kon je alle content nog bekijken en lezen. Er stond alleen een melding bovenin het scherm dat de website met javascript aan beter werkt en je de beste ervaring van de website dan krijgt.
 
+Hierna heb ik zelf ook gekeken wat voor opties er mogelijk zijn om allemaal voor features te maken.
+Ik kwam dit voorbeeld tegen en ik vond het gelijk heel duidelijk.
+
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
+Bij deze eerste afbeelding ontbreekt er javascript en kan je met een input veld de volgorde aangeven.
+
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
+Bij de tweede afbeelding is er javascript toegevoegd en kan er gebruik worden gemaakt van een mooie drag-and-drop om de volgorde te bepalen.
 
 
 ## Bronnen: 
 - Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 
 - Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/ 
+
+- Youtube.(z.d.). Geraadpleegd op 27 juni 2020 van https://www.youtube.com/?hl=nl&gl=NL
+
+- Google.(z.d.). Geraadpleegd op 27 juni 2020 van https://www.google.nl/
+
+- Hearthpwn.(z.d.). Geraadpleegd op 27 juni 2020 van https://www.hearthpwn.com/
