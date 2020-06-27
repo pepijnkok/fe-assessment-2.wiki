@@ -1,6 +1,25 @@
 ##  Progressive Enhancement
  
-Niet elke website werkt in elke browser of op elk device. Dit zorgt ervoor dat sommige website's onbruikbaar kunnen worden door de grote hoeveelheid errors in oudere browsers of devices. Ik heb hier onderzoek naar gedaan en ik kwam er al snel achter dat veel website niet werken zonder javascript, hier zijn enkele voorbeelden:
+Niet elke website werkt in elke browser of op elk device. Dit zorgt ervoor dat sommige website's onbruikbaar kunnen worden door de grote hoeveelheid errors in oudere browsers of devices. 
+
+Progressive Enhancement (PE) is het principe om te beginnen met een solide basis en er vervolgens verbeteringen aan toe te voegen als je weet dat bepaalde gebruikers deze verbeterde ervaring aankunnen. Hierdoor blijft de solide basis altijd bruikbaar en voor de nieuwere browsers en devices zal er een betere ervaring beschikbaar zijn.
+
+PE verschilt heel erg van Graceful Degradation (GD) doordat GD de weg van complexiteit naar eenvoudigheid is. PE is de weg van eenvoudigheid naar complexiteit. PE wordt als een betere methode beschouwd dan GD omdat het in de solide basis al een groter aantal potentiële problemen te behandelen heeft en gelijk kan oplossen.
+
+
+
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
+
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
+
+
+![image](https://user-images.githubusercontent.com/59015908/85931127-53f5b800-b8c2-11ea-9f09-3eff4bcc44f9.png)
+
+
+
+
+
+Ik heb hier onderzoek naar gedaan en ik kwam er al snel achter dat veel website niet werken zonder javascript, hier zijn enkele voorbeelden:
 
 ![Screenshot 2020-06-27 at 22 20 40](https://user-images.githubusercontent.com/59015908/85931499-1e060300-b8c5-11ea-85a8-c40b2f5224fd.png)
 Youtube is onbruikbaar zonder javascript omdat je geen enkele video meer kan zien of op kan klikken.
@@ -13,19 +32,6 @@ En bij Twitch blijft de pagina oneindig laden en kom je er dus zonder javascript
 Ik heb ook een goed voorbeeld gevonden waar de website nog prima werkte zonder javascript.
 Bij deze website kon je alle content nog bekijken en lezen. Er stond alleen een melding bovenin het scherm dat de website met javascript aan beter werkt en je de beste ervaring van de website dan krijgt.
 
-Progressive enhancement houdt in dat websites en webapplicaties alsnog werken in browsers die geen css of javascript ondersteunen.
-Hiermee start je dus met een sterke basis en voeg je hierna 
-
-
-![image](https://user-images.githubusercontent.com/59015908/85931127-53f5b800-b8c2-11ea-9f09-3eff4bcc44f9.png)
-Progressive Enhancement (PE) is the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience.
-
-PE differs from Graceful Degradation (GD) in that GD is the journey from complexity to simplicity, whereas PE is the journey from simplicity to complexity. PE is considered a better methodology than GD because it tends to cover a greater range of potential issues as a baseline.
-
-
-![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/b6ae8154-8848-43b2-b036-2dcf9aa68c61/navigation-2.png)
-
-![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
 
 
 ## Bronnen: 
