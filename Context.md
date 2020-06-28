@@ -16,6 +16,8 @@ console.log(this)
 new Pepijn();
 ```
 
+![Screenshot 2020-06-28 at 02 04 51](https://user-images.githubusercontent.com/59015908/85934525-c1fea700-b8e3-11ea-9f80-7af418389d49.png)
+
 
 ## Bronnen
 Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
