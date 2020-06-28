@@ -8,7 +8,7 @@ console.log(this)
 
 ![Screenshot 2020-06-28 at 01 54 52](https://user-images.githubusercontent.com/59015908/85934433-6e3f8e00-b8e2-11ea-8cc9-2dad9d418bd6.png)
 
-Als je 'this' in een ander object gebruikt i.p.v. het globale object window zoals bij het volgende stukje code:
+Als je 'this' in een ander object gebruikt i.p.v. het globale object window ziet het er uit als het volgende stukje code:
 
 ```javascript
 function Pepijn(){
